@@ -3,17 +3,18 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.63</title>
-            <pubDate>Mon, 30 Nov 2026 16:26:01 +0800</pubDate>
-            <sparkle:version>85</sparkle:version>
-            <sparkle:shortVersionString>1.4.63</sparkle:shortVersionString>
+            <title>1.4.64</title>
+            <pubDate>Mon, 30 Nov 2026 17:23:15 +0800</pubDate>
+            <sparkle:version>86</sparkle:version>
+            <sparkle:shortVersionString>1.4.64</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- The address bar now floats just under the tabs, at the top of the page, rather than at the bottom.
-  Click it to search, and the results drop down beneath it. Find on this page sits just under it.
-  It slides away with the tabs as you scroll down, and comes back with them.
+            <description sparkle:format="markdown"><![CDATA[- Opening several links from one page in new tabs, then reading them one by one, now flows: close
+  the tab you're reading and ibid goes on to the next one you haven't looked at yet. Once you've
+  read them all, closing the last takes you back to the page you started from.
+- Links opened in new tabs from the same page now line up in the order you opened them.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.63.zip" length="3287665" type="application/octet-stream" sparkle:edSignature="R4v9QLKRNb8HtsQTv9HhpK9XyP0LupC6DAiopGjKp92nEsogxnXN8atOAQk5TuPgsYP2urqIwqux5a7OLt7DDw=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.64.zip" length="3289515" type="application/octet-stream" sparkle:edSignature="n/BSNJQnMNEbyu31T+DIMrOhN7vJI8HQ4vHdhVtl2CdXSJNatz4V3eEAHUPeGQCWjJYCl2fpgcHL1wkj+UEsBw=="/>
         </item>
     </channel>
 </rss>
