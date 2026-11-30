@@ -3,19 +3,17 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.62</title>
-            <pubDate>Mon, 30 Nov 2026 16:11:28 +0800</pubDate>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>1.4.62</sparkle:shortVersionString>
+            <title>1.4.63</title>
+            <pubDate>Mon, 30 Nov 2026 16:26:01 +0800</pubDate>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>1.4.63</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Your highlights and notes no longer change while you use a page. Some websites change their own
-  address when you click a button on them, such as choosing between versions of an example. ibid
-  used to treat each of those addresses as a different page and showed a different set of
-  highlights for each one. Now they stay put. Highlights that had been split across those
-  addresses come back together the next time you switch between them.
+            <description sparkle:format="markdown"><![CDATA[- The address bar now floats just under the tabs, at the top of the page, rather than at the bottom.
+  Click it to search, and the results drop down beneath it. Find on this page sits just under it.
+  It slides away with the tabs as you scroll down, and comes back with them.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.62.zip" length="3288384" type="application/octet-stream" sparkle:edSignature="C1kFpp9QjTA/1xWEVUwl/mKAQIq0C2MawgZFl2ogE0Or3t6iIKNGUJawi9sTXfbVt/DS4Y1Fng1Xv3xiVTGVAA=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.63.zip" length="3287665" type="application/octet-stream" sparkle:edSignature="R4v9QLKRNb8HtsQTv9HhpK9XyP0LupC6DAiopGjKp92nEsogxnXN8atOAQk5TuPgsYP2urqIwqux5a7OLt7DDw=="/>
         </item>
     </channel>
 </rss>
