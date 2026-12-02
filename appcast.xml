@@ -3,17 +3,16 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.66</title>
-            <pubDate>Wed, 02 Dec 2026 15:48:59 +0800</pubDate>
-            <sparkle:version>88</sparkle:version>
-            <sparkle:shortVersionString>1.4.66</sparkle:shortVersionString>
+            <title>1.4.67</title>
+            <pubDate>Wed, 02 Dec 2026 15:54:07 +0800</pubDate>
+            <sparkle:version>89</sparkle:version>
+            <sparkle:shortVersionString>1.4.67</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Tab titles no longer jump about as you close tabs or move across them. A long title now fades
-  out at its end instead of being cut short with "…", and a tab's close button appears over that
-  fade without moving the words.
+            <description sparkle:format="markdown"><![CDATA[- The colours in the bar that comes up when you highlight are now small rounded squares instead
+  of long pills. The one you've chosen is a little bigger, with a dark edge.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.66.zip" length="3298558" type="application/octet-stream" sparkle:edSignature="kSZacQhTsN855g6LwBiMLlQxHUCbtcW6k8+aP5FGLaoBRqdqvPJHDPBWXVx4byrrJVtP2guP2QWdXmv+l6bNAA=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.67.zip" length="3298671" type="application/octet-stream" sparkle:edSignature="5NfOhQukMGErVJI1cjhFaqgfNGuHbO3abMjKKPVWT4mIDXaPhp4nxUOAE7RgMM2/x1btkx8OX6j9OCSWyxbuBQ=="/>
         </item>
     </channel>
 </rss>
