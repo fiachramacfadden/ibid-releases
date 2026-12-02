@@ -3,16 +3,16 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.68</title>
-            <pubDate>Wed, 02 Dec 2026 16:06:32 +0800</pubDate>
-            <sparkle:version>90</sparkle:version>
-            <sparkle:shortVersionString>1.4.68</sparkle:shortVersionString>
+            <title>1.4.69</title>
+            <pubDate>Wed, 02 Dec 2026 16:48:41 +0800</pubDate>
+            <sparkle:version>91</sparkle:version>
+            <sparkle:shortVersionString>1.4.69</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- The colours in the highlight bar are bigger squares with sharper corners, set closer together,
-  so they're easier to see and to hit.
+            <description sparkle:format="markdown"><![CDATA[- Dragging a tab to move it along the row works as it should again: the tab you're holding stays
+  in sight under your pointer instead of vanishing until you let go.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.68.zip" length="3298726" type="application/octet-stream" sparkle:edSignature="ZZ/FWHXc4GRlgIFgMhLiYmHWSq0LfCJA2iIYz4iuKCr5S3T/4dcb/MUF+qVIzgTOGj1L8vQjq+ajq6hjoGPbAg=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.69.zip" length="3313817" type="application/octet-stream" sparkle:edSignature="nTFAultolvaIfSAY09SkAzkHEQ9EyDrODKGQy1NibxIzbsM8dVsu6I5kSdfPy9wjDn8/m0ske6Kgw8B6Kf5dCw=="/>
         </item>
     </channel>
 </rss>
