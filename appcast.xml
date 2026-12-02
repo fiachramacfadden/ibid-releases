@@ -3,17 +3,17 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.65</title>
-            <pubDate>Wed, 02 Dec 2026 13:13:55 +0800</pubDate>
-            <sparkle:version>87</sparkle:version>
-            <sparkle:shortVersionString>1.4.65</sparkle:shortVersionString>
+            <title>1.4.66</title>
+            <pubDate>Wed, 02 Dec 2026 15:48:59 +0800</pubDate>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>1.4.66</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Closing tabs one after another is quicker: while your pointer stays on the row of tabs, the tabs
-  keep their size, so the next tab's close button slides right under the pointer and you can keep
-  clicking in the same spot. Once you move away, the tabs spread out to fill the room.
+            <description sparkle:format="markdown"><![CDATA[- Tab titles no longer jump about as you close tabs or move across them. A long title now fades
+  out at its end instead of being cut short with "…", and a tab's close button appears over that
+  fade without moving the words.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.65.zip" length="3296960" type="application/octet-stream" sparkle:edSignature="K0o0tgcIXbdR1n2NC4DJQxJwzukrDh36Fo9ztlLkWmcK1UxDytbbkKs+jlkQnANtStMlkq74OMCYdIYSJy23DQ=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.66.zip" length="3298558" type="application/octet-stream" sparkle:edSignature="kSZacQhTsN855g6LwBiMLlQxHUCbtcW6k8+aP5FGLaoBRqdqvPJHDPBWXVx4byrrJVtP2guP2QWdXmv+l6bNAA=="/>
         </item>
     </channel>
 </rss>
