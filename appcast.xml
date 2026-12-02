@@ -3,16 +3,16 @@
     <channel>
         <title>ibid</title>
         <item>
-            <title>1.4.67</title>
-            <pubDate>Wed, 02 Dec 2026 15:54:07 +0800</pubDate>
-            <sparkle:version>89</sparkle:version>
-            <sparkle:shortVersionString>1.4.67</sparkle:shortVersionString>
+            <title>1.4.68</title>
+            <pubDate>Wed, 02 Dec 2026 16:06:32 +0800</pubDate>
+            <sparkle:version>90</sparkle:version>
+            <sparkle:shortVersionString>1.4.68</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- The colours in the bar that comes up when you highlight are now small rounded squares instead
-  of long pills. The one you've chosen is a little bigger, with a dark edge.
+            <description sparkle:format="markdown"><![CDATA[- The colours in the highlight bar are bigger squares with sharper corners, set closer together,
+  so they're easier to see and to hit.
 
 ]]></description>
-            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.67.zip" length="3298671" type="application/octet-stream" sparkle:edSignature="5NfOhQukMGErVJI1cjhFaqgfNGuHbO3abMjKKPVWT4mIDXaPhp4nxUOAE7RgMM2/x1btkx8OX6j9OCSWyxbuBQ=="/>
+            <enclosure url="https://fiachramacfadden.github.io/ibid-releases/ibid-1.4.68.zip" length="3298726" type="application/octet-stream" sparkle:edSignature="ZZ/FWHXc4GRlgIFgMhLiYmHWSq0LfCJA2iIYz4iuKCr5S3T/4dcb/MUF+qVIzgTOGj1L8vQjq+ajq6hjoGPbAg=="/>
         </item>
     </channel>
 </rss>
